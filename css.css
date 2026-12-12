@@ -1,0 +1,223 @@
+body {
+    margin: 0;
+    padding: 0;
+
+
+}
+
+.container {
+    margin: auto;
+    text-align: center;
+    width: 100%;
+    background-color: #dbe4ef;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    border-radius: 10%;
+    background-color: #55c7d6;
+}
+
+a {
+    text-decoration: none;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: rgb(115, 144, 237);
+    color: white;
+    padding: 7px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    margin-left: 10px;
+}
+
+p {
+    font-family: sans-serif;
+
+}
+
+h1 {
+    font-family: sans-serif;
+}
+
+h2 {
+    font-family: sans-serif;
+}
+
+h3 {
+    font-family: sans-serif;
+}
+
+span {
+    font-family: sans-serif;
+    margin-bottom: 10px;
+}
+
+.header {
+    background-color: rgb(83, 118, 236);
+    margin: auto;
+    padding: 20px 20px 20px 20px;
+    width: 70%;
+    text-align: center;
+    border-radius: 15px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    color: white;
+}
+
+
+.header p {
+    color: rgb(31, 83, 161);
+}
+
+.about {
+    text-align: left;
+    border: 1px solid black;
+    width: 70%;
+    padding: 20px 20px 20px 20px;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+.about a {
+    background-color: rgb(115, 144, 237);
+    border-radius: 10px;
+}
+
+.about span {
+    color: rgb(31, 83, 161);
+}
+
+.about img {
+
+
+    width: 12%;
+    border-radius: 50%;
+    float: left;
+    margin-right: 15px;
+
+
+}
+
+.clear {
+    clear: both;
+}
+
+.skills {
+    text-align: left;
+    background-color: white;
+    width: 70%;
+    padding: 20px 20px 20px 20px;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    border: 1px solid black;
+}
+
+.skills p {
+    margin-top: 10px;
+}
+
+.skillcard {
+    float: left;
+    width: 23%;
+    box-sizing: border-box;
+    border: 1px solid black;
+    margin: 5px;
+    padding: 10px;
+    background-color: #dbe4ef;
+    border-radius: 5%;
+
+}
+
+.skillcard h3 {
+    color: rgb(31, 83, 161);
+}
+
+.exper {
+    text-align: left;
+    background-color: white;
+    width: 70%;
+    padding: 20px 20px 20px 20px;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    border: 1px solid black;
+}
+
+.exper span {
+    display: block;
+}
+
+
+.exper img {
+    width: 10%;
+    border: 5px solid black;
+    border-radius: 10px;
+    float: left;
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.special {
+    color: rgb(31, 83, 161);
+}
+
+.info {
+
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    border-radius: 2%;
+    border-left: 5px solid;
+    border-left-color: blue;
+    background-color: rgb(235, 240, 240);
+}
+
+.contact {
+    text-align: left;
+    background-color: rgb(83, 118, 236);
+    width: 70%;
+    padding: 20px 20px 20px 20px;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    color: white;
+}
+
+
+
+.contact a {
+    float: left;
+    margin-left: 10px;
+}
+
+.footer {
+    text-align: center;
+    background-color: rgb(4, 0, 11);
+    width: 70%;
+    padding: 20px 20px 20px 20px;
+    margin: auto;
+    margin-top: 10px;
+
+    border-radius: 15px;
+    box-sizing: border-box;
+    border: 1px solid rgb(0, 0, 0);
+    color: white;
+
+}
+
+
+
+.footer span {
+    color: blue;
+}
